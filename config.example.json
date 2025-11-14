@@ -1,0 +1,9 @@
+{
+    "projects": ["HADOOP", "SPARK", "KAFKA"],
+    "maxResultsPerRequest": 50,
+    "jqlExtra": "",
+    "outputDir": "./output",
+    "stateFile": "./state.json",
+    "userAgent": "apache-jira-scraper/1.0"
+  }
+  
